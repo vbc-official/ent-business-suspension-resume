@@ -1,0 +1,17 @@
+{
+  "name": "ent-business-suspension-resume",
+  "displayName": "Thủ tục tạm ngừng kinh doanh và hoạt động trở lại trước hạn",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ent-business-suspension-resume",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thủ tục tạm ngừng kinh doanh và hoạt động trở lại trước hạn - thủ tục thông báo tạm ngừng kinh doanh (tối đa 1 năm/lần) hoặc hoạt động trở lại trước thời hạn đã | AI Skill Pháp lý DN",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ent-business-suspension-resume cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ent-business-suspension-resume"
+  ]
+}
